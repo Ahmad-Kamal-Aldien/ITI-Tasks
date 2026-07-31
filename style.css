@@ -1,0 +1,100 @@
+body {
+  background-color: #f2f2f2;
+  font-family: Arial;
+  margin: 0;
+  padding: 20px;
+}
+
+#container {
+  width: 780px;
+  margin-left: auto;
+  margin-right: auto;
+  background-color: #ffffff;
+  border: 1px solid #cccccc;
+  padding: 10px;
+}
+
+#header {
+  background-color: #333333;
+  color: #ffffff;
+  padding: 10px;
+  text-align: center;
+}
+
+#header h1 {
+  margin: 0;
+  font-size: 28px;
+}
+
+#navbar {
+  background-color: #eeeeee;
+  padding: 8px;
+  text-align: center;
+  border-bottom: 2px solid #cccccc;
+}
+
+#navbar ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+#navbar ul li {
+  display: inline;
+  padding: 0 15px;
+}
+
+#navbar ul li a {
+  color: #333333;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+#navbar ul li a:hover {
+  color: #006699;
+  text-decoration: underline;
+}
+
+#content {
+  padding: 10px 5px;
+}
+
+
+.post {
+  border-bottom: 1px dashed #cccccc;
+  padding: 15px 5px;
+  margin-bottom: 10px;
+}
+
+.post h2 {
+  color: #222222;
+  margin: 0 0 5px 0;
+  font-size: 22px;
+}
+
+.post .post-date {
+  color: #888888;
+  font-size: 12px;
+  margin-bottom: 10px;
+}
+
+.post p {
+  color: #444444;
+  line-height: 1.6;
+  margin: 0;
+}
+
+
+#footer {
+  background-color: #333333;
+  color: #ffffff;
+  text-align: center;
+  padding: 12px;
+  font-size: 13px;
+  margin-top: 10px;
+}
+
+#footer a {
+  color: #ffcc00;
+  text-decoration: none;
+}
